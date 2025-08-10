@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # MOJ-WSS-Coding-Assignment
 Product Management System - A full-stack application built with .NET Core and Vue.js
 =======
